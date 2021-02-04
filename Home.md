@@ -1,8 +1,12 @@
 This is a **Minecraft Forge** mod which adds Wooden Shears to the game.
 
+![Wooden Shears](https://raw.githubusercontent.com/cech12/WoodenShears/master/material/logo.png)
+
+Wooden Shears act like vanilla Shears but have only a **durability of 50**. 
+
 ![Crafting recipe](https://raw.githubusercontent.com/cech12/WoodenShears/master/material/crafting.png)
 
-Wooden Shears act like vanilla Shears but have only a **durability of 50**. Craftable with two Planks.
+Craftable with two Planks.
 
 ### Supported Behaviour
 
