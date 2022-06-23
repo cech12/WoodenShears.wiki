@@ -20,7 +20,7 @@ Craftable with two Planks.
 
 ## Configuration
 
-Since mod version 1.2.0.0 there is a server confi file, where you can configure preferences of the wooden shears. It lies in serverconfig directory of each savegame.
+Since mod version 1.2.0.0 there is a server config file, where you can configure preferences of the wooden shears. It lies in serverconfig directory of each savegame.
 
 ### durability
 
