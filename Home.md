@@ -27,3 +27,11 @@ Since mod version 1.2.0.0 there is a server config file, where you can configure
 Defines the maximum durability of Wooden Shears.
 * 50 - 50 shearing interactions (**default**)
 * 0 - deactivates the durability
+
+## Dependencies
+
+The Fabric / Quilt version needs the following mods:
+
+- Fabric API ([Github](https://github.com/FabricMC/fabric), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/fabric-api), [Modrinth](https://modrinth.com/mod/fabric-api)) 
+- Cloth Config API ([Github](https://github.com/shedaniel/cloth-config), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/cloth-config), [Modrinth](https://modrinth.com/mod/cloth-config))
+- WSMLMB ([Github](https://github.com/AnAwesomGuy/wsmlmb), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/wsmlmb), [Modrinth](https://modrinth.com/mod/wsmlmb))
