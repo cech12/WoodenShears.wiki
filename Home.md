@@ -1,4 +1,4 @@
-This is a **Minecraft Forge** mod which adds Wooden Shears to the game.
+This is a **Minecraft** mod which adds Wooden Shears to the game.
 
 ![Wooden Shears](https://raw.githubusercontent.com/cech12/WoodenShears/master/material/logo.png)
 
@@ -17,6 +17,7 @@ Craftable with two Planks.
 * shearing pumpkins
 * shearing snow golems
 * shearing beehives or bee nests at honey level 5
+* ... (everything vanilla shears can do)
 
 ## Dependencies
 
